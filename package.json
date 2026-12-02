@@ -1,0 +1,19 @@
+{
+  "name": "pr-monitoring-dashboard",
+  "version": "1.0.0",
+  "description": "Dashboard monitoring PR-PO Procurement Petrindo - Lead Time SLA, Outstanding, Workload PIC, Reassignment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test_core.js && node test_server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "xlsx": "^0.18.5"
+  }
+}
